@@ -1,102 +1,55 @@
 <h2 align="left">Olá! Sou o Nicolas Bongiolo ☕</h2>
 
-Estudante do Técnico em Informática no CEDUP Abílio Paulo (Criciúma/SC), focado em **desenvolvimento Full Stack**. Em busca de estágio a partir de dezembro de 2026.
+Desenvolvedor **Full Stack em formação** em Içara/SC. Termino o Técnico em Informática no CEDUP Abílio Paulo em dez/2026 e começo **Engenharia de Software na UniSATC** em fev/2027, à noite.
+Busco minha primeira oportunidade como desenvolvedor, **disponível a partir de janeiro de 2027**.
 
-### Projetos em destaque
-- **[DangerMap](https://github.com/NicolasSC2009/DangerMap)**: TCC. Mapa colaborativo de riscos urbanos (web e Android). Sou responsável pela API em Node.js/TypeScript, pelo banco PostgreSQL + PostGIS e pela integração com o Google Gemini, que sugere a categoria a partir da foto.
-- **[FlyFoodz](https://github.com/NicolasSC2009/FlyFoodz)**: sistema de pedidos para restaurantes em PHP e MySQL, com 4 perfis de usuário.
-  <p>
-    <a href="https://nicolassc2009.github.io/meu-cartao-digital/">
-      <img src="https://img.shields.io/badge/Meu_Cartão_Digital-8A2BE2?style=for-the-badge&logo=linktree&logoColor=white">
-    </a>
-  </p>
-<br>
-<br>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/NicolasSC2009/NicolasSC2009/languages-output/languages.svg" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<img align="right" height="150" src="https://media.tenor.com/gKpkun1a8FMAAAAi/madara-gitar.gif"  />
-
-###
-<br>
-<br>
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="59" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="59" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="59" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="59" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/spring/6DB33F" height="59" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="59" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="59" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="59" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="59" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="59" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="59" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="59" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="59" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="59" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="59" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="59" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="59" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="59" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/apachemaven/C71A36" height="59" alt="apachemaven logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/trello/0052CC" height="59" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/jira/0052CC" height="59" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/linux/FCC624" height="59" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="59" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="59" alt="figma logo"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.instagram.com/nicolas_bongiolo_?igsh=Z3lwZzZrdXhhcTl0" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" alt="Instagram" />
+<p>
+  <a href="https://nicolassc2009.github.io/meu-cartao-digital/">
+    <img src="https://img.shields.io/badge/Meu_portfólio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
-  <a href="https://www.twitch.tv/irineudovatu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&style=for-the-badge" height="35" alt="Twitch" />
+  <a href="https://www.linkedin.com/in/nicolas-pacheco-bongiolo-09b78b3b4/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:nicolas.bongiolo@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="Gmail" />
+    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://www.linkedin.com/in/nicolas-pacheco-bongiolo-09b78b3b4/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
+</p>
+
+### Projetos em destaque
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **[DangerMap](https://github.com/NicolasSC2009/DangerMap)** | TCC em dupla: mapa colaborativo de riscos urbanos, com versões web, Android e Windows. Fiquei com o back-end: API, banco e integração com o Google Gemini. | Node.js, TypeScript, Express, PostgreSQL + PostGIS, Prisma, React, Vitest |
+| **[Rota SC](https://github.com/NicolasSC2009/rota-sc)** 🥈 | Jogo educativo sobre a cultura de Santa Catarina. **Vice-campeão do INOVA Júnior 2026.** | React, TypeScript, Phaser, Three.js, Node.js, Express |
+| **[Brakion.AI](https://github.com/NicolasSC2009/brakion-ai)** | Assistente de IA para Windows, com voz, memória e modo de programação. Mais de 700 testes automatizados. | Python, FastAPI, Electron, React, LLMs (Groq, Gemini, Ollama) |
+| **[FlyFoodz](https://github.com/NicolasSC2009/FlyFoodz)** | Sistema de pedidos para restaurantes, com 4 perfis de usuário. | PHP, MySQL, Bootstrap |
+
+Também desenvolvi um **app Android em Kotlin** que exporta em lote as conversas do WhatsApp de um gestor para o Google Drive.
+
+**Como trabalho:** no Rota SC e em boa parte do Brakion.AI, desenvolvi com o **Claude Code**. Eu descrevo cada tarefa por escrito, reviso o código gerado e só considero pronto depois de testado.
+
+### Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,vite,tailwind,threejs,electron,html,css,bootstrap" alt="Front-end e Node" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,docker,py,fastapi,kotlin,php,java,spring" alt="Back-end e bancos" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma" alt="Ferramentas" />
+</p>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/NicolasSC2009/NicolasSC2009/languages-output/languages.svg" height="150" alt="Linguagens mais usadas" />
 </div>
-
-
-###
 
 <br clear="both">
 
 <img src="https://raw.githubusercontent.com/NicolasSC2009/NicolasSC2009/snake-output/snake.svg" alt="Snake animation" />
 
-###
+<p align="right">
+  <img height="56" src="https://media.tenor.com/gKpkun1a8FMAAAAi/madara-gitar.gif" alt="" />
+  <a href="https://www.instagram.com/nicolas_bongiolo_?igsh=Z3lwZzZrdXhhcTl0"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.twitch.tv/irineudovatu"><img src="https://img.shields.io/badge/-Twitch-9146FF?style=flat&logo=twitch&logoColor=white" alt="Twitch" /></a>
+</p>
