@@ -1,7 +1,7 @@
 <h2 align="left">Olá! Sou o Nicolas Bongiolo ☕</h2>
 
-Desenvolvedor **Full Stack em formação** em Içara/SC. Termino o Técnico em Informática no CEDUP Abílio Paulo em dez/2026 e começo **Engenharia de Software na UniSATC** em fev/2027, à noite.
-Busco minha primeira oportunidade como desenvolvedor, **disponível a partir de janeiro de 2027**.
+**Técnico em Informática** formado pelo CEDUP Abílio Paulo, em Içara/SC. Em fev/2027 começo **Engenharia de Software na UniSATC**, à noite.
+Busco meu **primeiro emprego em suporte técnico**, com disponibilidade a partir de janeiro de 2027. Também desenvolvo sistemas, e os principais estão logo abaixo.
 
 <p>
   <a href="https://nicolassc2009.github.io/meu-cartao-digital/">
